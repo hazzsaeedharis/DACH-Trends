@@ -1,0 +1,48 @@
+# FastAPI and Web Framework
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-multipart
+
+# AWS Integration
+boto3
+botocore
+
+# Data Collection Libraries
+pytrends
+tweepy
+praw # Reddit API
+asyncpraw # Async Reddit API
+beautifulsoup4 # Web scraping
+requests # HTTP requests
+TikTokApi # TikTok API
+playwright # Web scraping with JS rendering
+playwright-stealth # Anti-detection for Playwright
+
+# AI/ML for Categorization
+groq # AI categorization
+
+# Data Processing
+pandas
+numpy
+
+# Database
+aiosqlite
+
+# Scheduling
+schedule
+APScheduler
+
+# Utilities
+python-dotenv
+python-dateutil
+pytz
+
+# Logging
+loguru
+
+# HTTP Client with retry
+httpx
+tenacity
+
